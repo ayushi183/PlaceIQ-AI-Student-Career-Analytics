@@ -21,3 +21,6 @@ generated_assessments/
 # OS files
 .DS_Store
 Thumbs.db
+
+git add .gitignore
+git commit -m "Remove backup files from project"
