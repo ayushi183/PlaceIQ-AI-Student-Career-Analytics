@@ -22,5 +22,6 @@ generated_assessments/
 .DS_Store
 Thumbs.db
 
-git add .gitignore
-git commit -m "Remove backup files from project"
+# Exclude local Git backup and old application backup
+.git_backup/
+app_backup_working.py
